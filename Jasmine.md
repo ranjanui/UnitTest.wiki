@@ -17,6 +17,23 @@ describe('A Suite', function(){
   })
 })
 ```
+#### Expectation:
+* Built with the function expect(), that takes a value called **actual value**
+* It is chained with matcher function, that takes **expected value**
 
+#### Matcher
+* Implements boolean comparison between actual value and expected value
+* for negative assertion chained with not before calling matcher
+
+```
+describe('toBe matcher comparision with ===', function(){
+  it("has a positive case", function(){
+    expect(true).toBe(true);
+  });
+  it("has a negative case", function(){
+    expect(false).toBe(true);
+  });
+})
+```
 
 
