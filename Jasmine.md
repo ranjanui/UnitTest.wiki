@@ -189,3 +189,15 @@ describe("Pending specs", function() {
 * Special matchers required to interact with spies - toHaveBeenCalled, toHaveBeenCalledWith, 
 
 
+### Unit test $http service
+* suppose we need to unit test below test, we need to use ngMock’s $httpBackend.when function
+```
+$http.get('http://localhost/foo')
+  .success(function(data, status, headers, config) {
+    $scope.valid = true;
+    $scope.response = data;
+  })
+  .error(function(data, status, headers, config) {
+    $scope.valid = false;
+});
+```
